@@ -36,8 +36,9 @@ const SITE = {
       // link: "profile" にすると、このサイトのプロフィールページに進みます
       //       ほかのサイトに飛ばしたいときは "https://..." を書きます（空ならタップしても何もしません）
       // image: 制作物のスクリーンショット 例: "images/work-timetable.png"
-      { title: "自己紹介サイト", image: "", link: "https://wasedasai.github.io/26-Shinki-Introduction/html/maeda.html" },
-      { title: "早稲田祭2026公式サイトー〇〇", image: "", link: "" },
+      { title: "自己紹介サイト", image: "images/work-profile.png", link: "https://wasedasai.github.io/26-Shinki-Introduction/html/maeda.html" },
+      { title: "早稲田祭2026公式サイトーキャッチコピー・ロゴ", image: "images/work-catchcopy.png", link: "https://wasedasai.net/catchcopy-logo" },
+      { title: "早稲田祭2026公式サイトーアーティストライブ", image: "images/work-artist.png", link: "https://wasedasai.net/artist" },
     ],
   },
 
